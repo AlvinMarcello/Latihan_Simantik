@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML CSS SEDERHANA</title>
+    <style>
+        body{
+            background-color: lightskyblue;
+            width: 100dvw;
+            height: 100dvw;
+            margin: 0;
+        }
+        header{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            color: darkblue;
+
+        }
+        nav{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            text-align: center;
+            gap: 30px;
+
+        }
+        nav > section{
+            width: 20dvw;
+            height: 2dvw;
+            background-color: white;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            justify-items: center;
+            color: darkblue;
+            gap: 30px;
+            padding: 5px 10px 5px 10px;
+            border-radius: 20px;
+            
+        }
+        main{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            align-items: center;
+            justify-items: center;
+        }
+        main > section{
+            background-color: white;
+            width: 20dvw;
+            height: 15dvw;
+            display: grid ;
+            justify-content: center;
+            align-items: center;
+            border-radius: 10px;
+            padding: 15px 10px 15px 10px;
+            
+
+        }
+
+    </style>
+</head>
+<body>
+    
+    <header>
+        <h2>Fitur Hosting Kami Jelas Berbeda</h2>
+    </header>
+    <nav>
+        <section>
+        <a href="#">Kecepatan</a>
+        <a href="#">Multi Layer Caching</a>
+        <a href="#">Keamanan</a>
+        </section>
+    </nav>
+    <main>
+        <section>
+         <img src="img/turbo.PNG" alt="" width="50dvw">
+        <h2>Turbo Booster</h2>
+        <p>Turbo Booster berbasis pada teknologi LiteSpeed yang merupakan web server terbaik di dunia untuk membuat website anda 32x kali lebih cepat dibandingkan jika menggunakan Apache</p>
+        </section>
+        <section>
+            <img src="img/php.PNG" alt="" width="50dvw">
+            <h2>Optimized PHP</h2>
+            <p>Konfigurasi PHP dioptimalkan untuk eksekusi script dengan lebih cepat menggunakan LSAPI.juga mendukung multi-versi dari 5x hingga 8x untuk kompabilitas maksimal</p>
+        </section>
+        <section>
+            <img src="img/dna.PNG" alt="" width="50dvw">
+            <h2>DNS Tersebar di 8 lokasi</h2>
+            <p>DNS rumahweb disebar secara geografis  di asia eropa dan us agar proses resolve domain jadi lebih cepat dari seluruh dunia dan menambah redudancy secara sigmifikan.</p>
+        </section>
+        <section>
+            <img src="img/google.PNG" alt="" width="50dvw">
+            <h2>Google PageSpeed</h2>
+            <p>Modul pagespeed dari google otomatis melakukan minify pada HTML css dan js. juga mengoptimalkan cache dna image tentunya agar website jadi semakin ngebut</p>
+        </section>
+        <section>
+            <img src="img/data.PNG" alt="" width=" 50dvw">
+            <h2>Data Compression</h2>
+            <p>saat website diakses, file file yang dikirimkan ke browser pengunjung otomatis dikompresi sehingga 70% lebih kecil sehingga hemat bandwith dan tentu semakin cepat</p>
+        </section>
+        <section>
+            <img src="img/ssd.PNG" alt="" width="50vdw">
+            <h2>SSD /NVME STORAGE</h2>
+            <p>server hosting rumahweb menggunakan SSD/NVME storage dengan IOPS dan bandwith tercepat,menjamin kecepatan I/O untuk akses file dan query database</p>
+        </section>
+    </main>
+</body>
+</html>
